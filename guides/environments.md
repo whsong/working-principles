@@ -17,6 +17,26 @@
 - Creating symlinks needs Developer Mode or administrator rights.
 - Very long paths can fail; keep repositories near the drive root or the user directory.
 
+## File-sync folders
+
+Folders kept in step by a sync service such as OneDrive, Google Drive or Dropbox.
+
+### Any sync service
+
+- Keep the repository outside the synced folder. A sync service uploads files one at a time, while git relies on several files under `.git` changing together, so an interrupted or two-sided sync can corrupt the repository. Dependency folders such as `node_modules` hold tens of thousands of files that each machine should install for itself.
+- A synced folder is not updated atomically. Another device can see some files new and others old, and two devices that change the same file produce a conflict copy.
+- To read a repository's files on other devices, give the synced folder a read-only view of them and let one machine do all the writing. The repository stays the only original (handbook, chapter 3).
+
+### OneDrive on Windows
+
+Found by trial on 2026-12-01 with the OneDrive sync client on Windows 11; Microsoft does not document or support this, so repeat the trial after a client update.
+
+- OneDrive follows a directory junction placed inside its folder and uploads what the junction points to. A junction is therefore no way to keep a folder such as `node_modules` out of the upload.
+- The same behaviour gives the read-only view: a folder inside OneDrive that holds junctions to chosen folders of a repository kept elsewhere, for example `docs` and `src`, and none to `.git` or to dependency folders.
+- OneDrive does not notice a change made through the original path until it scans again. In the trial nothing was uploaded for several minutes; after sync was paused and resumed, the change was uploaded more than ten minutes later. The view lags, so do not rely on it being current.
+- A junction can point only to a folder.
+- OneDrive marks the junction read-only, and removing it then fails with "Access is denied". Clear the flag on the link itself (`attrib -R <junction> /L`), then remove the link with `rmdir`, which leaves the folder it points to untouched. Never delete a junction with a recursive delete.
+
 ## WSL
 
 - Keep repositories inside the Linux file system (under the home directory), not under `/mnt/c`. Access across the boundary is slow and file permissions and line endings behave differently.

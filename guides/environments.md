@@ -34,7 +34,7 @@ Found by trial on 2026-12-01 with the OneDrive sync client on Windows 11; Micros
 - OneDrive follows a directory junction placed inside its folder and uploads what the junction points to. A junction is therefore no way to keep a folder such as `node_modules` out of the upload.
 - The same behaviour gives the read-only view: a folder inside OneDrive that holds junctions to chosen folders of a repository kept elsewhere, for example `docs` and `src`, and none to `.git` or to dependency folders.
 - OneDrive does not notice a change made through the original path until it scans again. In the trial nothing was uploaded for several minutes; after sync was paused and resumed, the change was uploaded more than ten minutes later. The view lags, so do not rely on it being current.
-- A junction can point only to a folder.
+- A junction can point only to a folder. A file symbolic link does not extend the view to single files: OneDrive uploads it as an empty file, so other devices see the name with size 0 and no content (tried 2026-12-02). On the machine that holds the repository the link still opens the real file, so it helps local reading only. Creating one needs Developer Mode or administrator rights.
 - OneDrive marks the junction read-only, and removing it then fails with "Access is denied". Clear the flag on the link itself (`attrib -R <junction> /L`), then remove the link with `rmdir`, which leaves the folder it points to untouched. Never delete a junction with a recursive delete.
 
 ## WSL

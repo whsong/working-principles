@@ -1,9 +1,9 @@
 ---
 name: confluence-organization
-description: "Routine task: organise a Confluence site through the Atlassian connector. Across the spaces the user watches and the pages they link to, find groups of similar or superseded pages and pages that belong together but are neither linked nor filed together, and keep ONE tracker page up to date. Use when the user says Confluence organisation, organise or clean up Confluence pages, similar or duplicate or outdated pages, the Confluence tracker page, or asks to update a Confluence page as part of this routine."
+description: "Routine task: organize a Confluence site through the Atlassian connector. Across the spaces the user watches and the pages they link to, find groups of similar or superseded pages and pages that belong together but are neither linked nor filed together, and keep ONE tracker page up to date. Use when the user says Confluence organization, organize or clean up Confluence pages, similar or duplicate or outdated pages, the Confluence tracker page, or asks to update a Confluence page as part of this routine."
 ---
 
-# Routine task: organising Confluence pages
+# Routine task: organizing Confluence pages
 
 This skill is the method. It holds no site, space or page: those are settings, kept outside this skill (section 0).
 

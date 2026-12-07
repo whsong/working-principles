@@ -10,7 +10,7 @@ A project's documents start from the `AGENTS.md` at its root; how agents load th
 
 - the background: what the project is for and who uses the result;
 - the requirements and the acceptance criteria: what done looks like and how it will be checked;
-- the phases and the current status: what is finished, what is in progress, what comes next;
+- the phases and the current status: what exists now, what is in progress, what comes next. Finished steps are not listed (handbook, chapter 8);
 - working knowledge: lessons learned and pitfalls already met;
 - the one command each for set up, check, build and run;
 - a short map of where things live;

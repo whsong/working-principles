@@ -3,7 +3,7 @@
 
 Each group becomes one table row: topic, every page of the group as a smart-link card (grouped by role, current
 pages first), finding and recommendation, basis, status, and an empty cell for the owner's decision. The page is the
-only place where the owner sees which pages a group holds, so no page is left out or summarised as a count.
+only place where the owner sees which pages a group holds, so no page is left out or summarized as a count.
 Decisions already written on the live page are NOT merged here: read the page, keep its decision and status cells,
 and replace only rows whose content changed.
 

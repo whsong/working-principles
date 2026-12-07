@@ -25,6 +25,7 @@ Run it before reporting a change as finished. It compares the version lines, the
 ## Rules for editing
 
 - `HANDBOOK.md` governs. `CORE.md` states each handbook rule in one line. Change both in the same change, and raise the version line in both. The check does not compare the wording of the rules; that is done by reading.
+- What describes the use of this repository itself, such as how to install it, belongs in `README.md`.
 - State each rule once. A guide points to the handbook chapter and adds only what is concrete.
 - Change a guide's "Last checked" date only after checking its tool facts against the official documentation again.
 - The repository is public, so everything in it is written in English.

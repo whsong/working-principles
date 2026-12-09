@@ -1,6 +1,6 @@
 # Working Principles: Handbook
 
-Draft v0.13, 2026-12-07.
+Draft v0.14, 2026-12-08.
 
 How to do engineering work well, written for AI agents and the people who direct them. It is the seed of a textbook, and like a textbook it is revised as practice changes.
 
@@ -136,6 +136,11 @@ Prose is the weakest constraint, because it works only when read and obeyed ever
 - **Prefer primary sources** (official documentation, source code, raw data) to summaries and commentary. Label what is unverified.
 - **Date what you rely on.** Record the source and date of external facts that a decision rests on. Fast-moving fields make old advice wrong.
 - **Documents exist so that work can be resumed.** The test of a project's documents: a person or an agent who has never seen the project, arriving at any moment, including in the middle of a task that was interrupted, can learn the current state from the documents alone and carry on. Knowledge that lives only in a conversation is lost when the conversation ends, so write lessons and pitfalls where the next reader will look.
+- **Record what an answer found out.** By default, an answer or the result of an investigation that can be used again is written into a document, in the same turn and without being asked. This holds above all when the owner follows up with a question that asks for an investigation or an explanation: such a question shows that the documents did not answer it, and the next reader would have to ask it again.
+  - *What can be used again:* how something works, why it is the way it is, what was checked or measured and what came out, a pitfall and the way around it. An answer that only repeats what a document already says, or that matters to this conversation alone, is not written down.
+  - *Where it goes:* the place its subject already has (chapter 3, "Structure documents as you structure code"), at the level at which it is true (chapter 10). A finding about an item of an online issue tracker goes into that item. A new document is made only when no existing one fits.
+  - *The answer says where it was written,* so that the owner can find it and correct it.
+  - The owner can set this aside for one answer, for example by asking that a result be reported in the conversation only.
 - **Update documents in the same change.** A change is not finished until every document that describes what it touched states the new truth. Do not leave documentation for later.
 - **Record only what is in force.** A document describes the present, not the path that led to it; history belongs in version control. When something changes, rewrite the affected part so that it reads as if written today. Do not append the change as a log entry, and do not leave the superseded text in place. A plan follows the same rule: it lists what is still to be done. A step that is finished leaves the plan; what it produced is described as part of the present state, and that it was done is in the version history. Compare the documents with reality regularly and delete what no longer applies. A stale document is a serious defect, not an untidiness: it misleads more than a missing one.
 - **Split a document that has grown too long.** Move parts of it into sub-documents, and keep in the parent an index of every sub-document with what it holds. A reader then loads only what the task needs.

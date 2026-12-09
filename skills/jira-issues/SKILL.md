@@ -9,7 +9,7 @@ This skill is the method. It holds no site, project or person: those are setting
 
 ## 0. Find the settings before any call
 
-1. Decide which project this request belongs to. The instructions of the working folder (AGENTS.md) either describe one project or list several, each with its two settings files: the site settings and the project settings. If the request does not make the project clear, ask. Read both files of that project.
+1. Decide which project this request belongs to. The instructions of the working folder (AGENTS.md) either describe one project or list several, each with its two settings files: the site settings and the project settings. If the request does not make the project clear, ask. Read both files of that project, and a file of shared Jira-project settings when the project settings name one.
 2. If the instructions name no settings, or a needed value is missing: use the connector to discover what it can tell (accessible sites, required fields, transitions), and ask the user for the rest. Offer to write the answers into settings files made from [settings-template.md](settings-template.md).
 3. Never guess a site, a project, a parent issue, a space or a page, and never write to one the user has not named.
 4. Before the first write of a session, say which project and which parent or page the write goes to.

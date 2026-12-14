@@ -36,7 +36,6 @@ Copy the part you need, keep the headings exactly as they are (the skill refers 
 | Setting | Meaning | Where to find it | Value |
 |---|---|---|---|
 | Service and workspace | For example Bitbucket and its workspace id | The repository's address | |
-| Pull requests through the connector | Who may be named as reviewer, and whether to ask first | Your choice | |
 | Push and merge | Who pushes and who merges, and how | Your choice | |
 
 ## Part 2: project settings

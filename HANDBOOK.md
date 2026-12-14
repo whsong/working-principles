@@ -15,7 +15,7 @@ Guides build on this handbook: each gives concrete tools, defaults and templates
 
 - **Scope.** Every project of the owner, on any machine, with any agent.
 - **Precedence.** The owner's live instruction > the project's own instructions > this document and its guides. When two conflict, say so; do not pick silently.
-- **Global or project?** This repository is the personal level described in chapter 10. A rule belongs here if it would hold across a recognisable class of projects: all of them (Parts I and II), or all of one kind, such as every git repository or every Python package (a guide). A rule that is true because of one project's domain, history or choices belongs in that project. New rules start in a project and are promoted here only after several projects have needed them.
+- **Global or project?** This repository is the personal level described in chapter 10. A rule belongs here if it would hold across a recognizable class of projects: all of them (Parts I and II), or all of one kind, such as every git repository or every Python package (a guide). A rule that is true because of one project's domain, history or choices belongs in that project. New rules start in a project and are promoted here only after several projects have needed them.
 - **Named tools are dated.** Guides name real tools and give real defaults. Each states what it applies to and when it was last checked. Expect them to age, and check before relying on an old one.
 - **Changing it.** Agents do not edit this repository in the course of project work. They propose a change to the owner, with the evidence.
 - **Referenced, not copied.** Projects refer to these principles; they do not restate them.
@@ -128,7 +128,7 @@ Prose is the weakest constraint, because it works only when read and obeyed ever
 - **Detect, do not assume.** Check the operating system, shell and installed tools before relying on them. Keep machine-specific paths out of the work product.
 - **Pin what you depend on,** with a lockfile or exact versions, so the same inputs give the same result later.
 - **One documented command** for each routine action: set up, check, build, run.
-- **Normalise text.** One encoding and one line-ending convention, enforced automatically.
+- **Normalize text.** One encoding and one line-ending convention, enforced automatically.
 - **Build the lever.** When handwork repeats, replace it with a script or tool that can itself be checked.
 
 ### 8. Treat knowledge as perishable

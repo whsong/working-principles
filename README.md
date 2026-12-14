@@ -5,7 +5,7 @@ Working principles for engineering projects done with AI agents: general princip
 - [CORE.md](CORE.md): the short version, kept in an agent's context in every session. Start here.
 - [HANDBOOK.md](HANDBOOK.md): the long version, with the reasons and examples. Read when starting a project or when a rule in the core needs explaining.
 - [guides/](guides/): concrete tools, defaults and templates. Each guide states what it applies to and when it was last checked.
-- [skills/](skills/): skills for AI agents that are useful in every project, one folder each: `jira-issues` (issue tracking in Jira) and `confluence-organization` (keeping a Confluence site in order). They hold the method only; your site and project facts go into settings files that you keep yourself. How to install one is under Per-machine setup below.
+- [skills/](skills/): skills for AI agents that are useful in every project, one folder each: `jira-issues` (issue tracking in Jira), `confluence-organization` (keeping a Confluence site in order) and `document-cleanup` (reorganizing a project's working documents, with a script that checks them). They hold the method only; your site and project facts go into settings files that you keep yourself. How to install one is under Per-machine setup below.
 - [tools/ccs.py](tools/ccs.py): `ccs`, one file for Windows and Linux (Python 3, standard library only) that browses the Claude Code sessions of the current folder or of every folder, grouped by folder, with session id, title and first input. It previews and resumes a session, and deletes one to the trash. Install once per machine with `python tools/ccs.py install`, then run `ccs`.
 - [AGENTS.md](AGENTS.md): how to work on this repository itself.
 
@@ -69,6 +69,7 @@ Decide on each machine whether to do this. It makes the core load in every sessi
    ```
 
    The Claude Code documentation says that a skill folder may be a symbolic link; it does not mention junctions. A junction was tested on 2026-11-20 on Windows 11: the skill loaded in a new session. Then install what the skill's `requirements.txt` names, if it has one, and fill in its settings (`guides/ai-agents.md`, Skills).
+6. **Claude Code, the document check:** to have `skills/document-cleanup/check_documents.py` run at the start of every session, add a second hook to the `SessionStart` group of step 3. The comment at the top of the script gives the hook, and says what a tree of documents needs before the script checks it; in every other folder the hook prints nothing.
 
 Each machine, and each WSL distribution, has its own clone and its own `~/.claude/` (`guides/environments.md`); do not share one clone across the Windows and WSL file systems.
 

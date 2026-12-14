@@ -22,6 +22,12 @@ python tools/check_consistency.py
 
 Run it before reporting a change as finished. It compares the version lines, the principle titles and the list of guides across the documents.
 
+A change to `skills/document-cleanup/check_documents.py` is tested in that folder:
+
+```
+python -m unittest test_check_documents
+```
+
 ## Rules for editing
 
 - `HANDBOOK.md` governs. `CORE.md` states each handbook rule in one line. Change both in the same change, and raise the version line in both. The check does not compare the wording of the rules; that is done by reading.

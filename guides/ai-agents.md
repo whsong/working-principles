@@ -53,7 +53,7 @@ Sometimes one person wants an instruction in one project without committing it, 
 ## Skills
 
 - A skill is a directory with a `SKILL.md` in the open Agent Skills format (agentskills.io). Frontmatter needs `name` (lowercase, hyphens, equal to the directory name) and `description` (what it does and when to use it). Keep `SKILL.md` under 500 lines; put detail in files beside it.
-- Put project skills in `.claude/skills/<name>/`. Claude Code scans only that location, and Cursor loads it for compatibility, so it is the one directory both read. Cursor also reads `.agents/skills/`; Claude Code does not.
+- Put project skills in `.claude/skills/<name>/`. Inside a project it is the only directory that Claude Code's documentation names for skills (its skills page, read on 2026-12-14, does not mention `.agents/skills/`), and Cursor loads it for compatibility, so it is the one directory both read. Cursor also reads `.agents/skills/`.
 - Skills that one person uses in every project live at the personal level. `skills/` in this repository holds such skills, one folder each. A skill there holds the method only. What is true of one site, one person or one project is a setting: each skill has a `settings-template.md` that lists its settings, the filled-in settings files are kept outside this repository beside the project's documents, and the project's `AGENTS.md` names them. A skill asks when a setting is missing; it does not guess.
 - A script that belongs to a skill sits in the skill's folder and is called through `${CLAUDE_SKILL_DIR}`, so it is present wherever the skill is. Its dependencies are pinned in a `requirements.txt` beside it.
 

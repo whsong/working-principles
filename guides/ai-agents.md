@@ -63,5 +63,6 @@ Instruction files are guidance; an agent may decide a line does not apply. A rul
 
 - a linter rule, test or CI job where possible, since those bind every agent;
 - otherwise a hook in the agent's own configuration, for example a `PreToolUse` or `Stop` hook in `.claude/settings.json` for Claude Code.
+  - Claude Code reads `.claude/settings.json` only from the folder a session starts in, not from the folders above it (its documentation, read on 2026-12-11). A hook that must run for sessions started in several folders, such as the subfolders of one parent, goes into the user-level `~/.claude/settings.json`, and the script it calls decides from the session's folder whether to act.
 
 Keep the enforced set small. Each check sometimes fires wrongly and must be maintained.
